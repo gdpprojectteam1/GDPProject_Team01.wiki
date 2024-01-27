@@ -1,4 +1,4 @@
-Welcome to the GDP-Team 01 wiki!
+Welcome to GDP Team-01!
 
 | Name | Amit Harish Doddamani  | Rajesh Arigela | Sahithi Yamasani | Rahan Ahmed Mohammed | Sreeja Vasa | Varshini Chittepu | Sai Vamshi Krishna Gajji |
 | --- | --- | --- | --- | --- | --- | --- | --- | 
