@@ -1,15 +1,11 @@
 # Problem Statement (Draft 1):
 ---
-The current Food Bank System faces significant inefficiencies across various operational aspects, hindering its ability to effectively manage and coordinate the donation, distribution, and tracking of food items. These inefficiencies arise from the existing processes and functionalities, impacting user experience, resource utilization, and overall system effectiveness.
+The current food Bank Framework faces critical wasteful aspects over different operational perspectives, preventing its capacity to successfully oversee and arrange the gift, dissemination, and following of nourishment things. The current strategies and functionalities are the source of these wasteful aspects, which have an impact on the viability of the framework as a entirety, asset utilization, and client involvement.
+1. **Stock administration**: Incapable categorization and labeling ruin the centralized database utilized to track nourishment stock, making it troublesome to organize data successfully. Incapable stock administration and conceivable squander are assisted by inadequate notices for moo stock levels and looming expirations.
+2. **Volunteer coordination**: Following benefit hours, relegating volunteers to occupations, and finding volunteers are all made more challenging by wasteful volunteer planning and enlistment frameworks. Volunteer organization is made much more troublesome by the need of a intensive profile framework that incorporates abilities and accessibility.
+3. **Benefactor engagement**: There's no productive strategy for enlisting givers or entering gifts. Mistakes can happen whereas physically entering points of interest like sum, sort, and close dates, which can result in wrong records. Besides, making gift receipts by hand takes a parcel of time and is inclined to botches. 
+4. **Handling of Orders**: Orders for nourishment conveyance are not positioned agreeing to direness or any other particular needs. As a result, it is more troublesome to supply individuals in require with opportune, centered back. 
+5. **Analytics and Announcing**: The existing system's announcing highlights are deficient to offer exhaustive examinations of gifts, distributions, and stock levels. Arranging for future necessities, distinguishing patterns, and assessing the in general impact of the nourishment bank's operations are all hampered by lacking analytics instruments.
 
-- **Inventory management**: Ineffective categorization and labeling hinder the centralized database used to track food inventory, making it difficult to organize information effectively. Ineffective stock management and possible waste are further caused by insufficient notifications for low stock levels and impending expirations.
-
- - **Volunteer coordination**: Ineffective volunteer scheduling and registration systems make it difficult to find volunteers, assign them to tasks, and keep track of their service hours. Volunteer administration is made much more difficult by the lack of a thorough profile system that includes skills and availability.
-
-- **Donor engagement**: There is no efficient method for registering donors or entering donations. Errors can occur while manually entering details like amount, type, and expiration dates, which can result in inaccurate records. Furthermore, creating donation receipts by hand takes a lot of time and is prone to mistakes.
-
-- **Processing of Orders**: There are no processes in place to prioritize food distribution orders based on urgency or other particular requirements. As a result, it is more difficult to provide people in need with timely, focused support.
-
-- **Analytics and Reporting**: The existing system's reporting features are insufficient to offer thorough analyses of donations, disbursements, and stock levels. Planning for future requirements, identifying trends, and evaluating the overall effect of the food bank's operations are all hampered by inadequate analytics tools.
 
 
