@@ -8,3 +8,5 @@
 [Meeting of Minutes](https://github.com/gdpprojectteam1/GDPProject_Team01/wiki/Client-Meeting-1)
 
 [Problem Statement](https://github.com/gdpprojectteam1/GDPProject_Team01/wiki/Problem-Statement)
+
+[Project Charter](https://github.com/gdpprojectteam1/GDPProject_Team01/wiki/Project-Charter-(Iteration-1))
