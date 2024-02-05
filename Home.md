@@ -10,3 +10,5 @@
 [Problem Statement](https://github.com/gdpprojectteam1/GDPProject_Team01/wiki/Problem-Statement)
 
 [Project Charter](https://github.com/gdpprojectteam1/GDPProject_Team01/wiki/Project-Charter-(Iteration-1))
+
+[Functional Requirements](https://github.com/gdpprojectteam1/GDPProject_Team01/wiki/Functional-Requirements)
