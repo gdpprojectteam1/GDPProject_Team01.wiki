@@ -37,8 +37,8 @@
 
 ### **Analytics and Announcing:**
 
-* The graph generated MUST provide comprehensive dashboards displaying trends and insights across donations, distributions, inventory, and nutritional value of food items.
-* The data MUST enable filtering and drill-down capabilities to analyze data by category, timeframe, donor, and recipient demographics.
-* The dashboard SHALL integrate data visualization tools for a clear and impactful presentation of analytics.
-* The data visualization SHALL allow exporting data for further analysis in external tools.
-* The charts MUST NOT allow for the personalization of data, graphs with user names, and other relevant information.
+* The graph generated **MUST** provide comprehensive dashboards displaying trends and insights across donations, distributions, inventory, and nutritional value of food items.
+* The data **MUST** enable filtering and drill-down capabilities to analyze data by category, timeframe, donor, and recipient demographics.
+* The dashboard **SHALL** integrate data visualization tools for a clear and impactful presentation of analytics.
+* The data visualization **SHALL** allow exporting data for further analysis in external tools.
+* The charts **MUST NOT** allow for the personalization of data, graphs with user names, and other relevant information.
